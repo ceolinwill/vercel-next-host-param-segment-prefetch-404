@@ -51,3 +51,5 @@ The `dest` comes from `getDestinationForSegmentRoute` in `packages/next/src/util
 - `next` 16.6.0-canary.38, and the same on 16.5.3
 - `vercel` 69.10.0, `@vercel/next` 43.0.1
 - Node.js 24.22.0, macOS (arm64)
+
+Reported as https://github.com/vercel/vercel/issues/17942.
