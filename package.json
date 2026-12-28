@@ -1,0 +1,17 @@
+{
+  "name": "vercel-next-host-param-segment-prefetch-404",
+  "private": true,
+  "scripts": {
+    "vercel-build": "next build",
+    "deploy": "vercel build --prod --yes && vercel deploy --prebuilt --prod --yes",
+    "probe": "node probe.mjs"
+  },
+  "dependencies": {
+    "next": "16.6.0-canary.38",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "vercel": "69.10.0"
+  }
+}
